@@ -1,0 +1,13 @@
+# 컴파일 산출물
+*.class
+
+# IDE
+.idea/
+*.iml
+.vscode/
+out/
+bin/
+
+# OS
+.DS_Store
+Thumbs.db
